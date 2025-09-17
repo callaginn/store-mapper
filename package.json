@@ -1,0 +1,11 @@
+{
+	"name": "store-mapper",
+	"version": "1.0.0",
+	"description": "StoreMapper helps users find nearby stores using map-based search and customizable filters.",
+	"main": "assets/store-mapper.js",
+	"author": "Stephen Ginn",
+	"license": "MIT",
+	"scripts": {
+		"start": "python3 -m http.server"
+	}
+}

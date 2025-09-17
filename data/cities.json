@@ -1,0 +1,170 @@
+[
+	{
+		"city": "Austin",
+		"state": "TX"
+	},
+	{
+		"city": "Houston",
+		"state": "TX"
+	},
+	{
+		"city": "Dallas",
+		"state": "TX"
+	},
+	{
+		"city": "San Antonio",
+		"state": "TX"
+	},
+	{
+		"city": "Fort Worth",
+		"state": "TX"
+	},
+	{
+		"city": "Miami",
+		"state": "FL"
+	},
+	{
+		"city": "Orlando",
+		"state": "FL"
+	},
+	{
+		"city": "Tampa",
+		"state": "FL"
+	},
+	{
+		"city": "Jacksonville",
+		"state": "FL"
+	},
+	{
+		"city": "Tallahassee",
+		"state": "FL"
+	},
+	{
+		"city": "Atlanta",
+		"state": "GA"
+	},
+	{
+		"city": "Savannah",
+		"state": "GA"
+	},
+	{
+		"city": "Augusta",
+		"state": "GA"
+	},
+	{
+		"city": "Columbus",
+		"state": "GA"
+	},
+	{
+		"city": "Charlotte",
+		"state": "NC"
+	},
+	{
+		"city": "Raleigh",
+		"state": "NC"
+	},
+	{
+		"city": "Asheville",
+		"state": "NC"
+	},
+	{
+		"city": "Greensboro",
+		"state": "NC"
+	},
+	{
+		"city": "Charleston",
+		"state": "SC"
+	},
+	{
+		"city": "Columbia",
+		"state": "SC"
+	},
+	{
+		"city": "Greenville",
+		"state": "SC"
+	},
+	{
+		"city": "Nashville",
+		"state": "TN"
+	},
+	{
+		"city": "Memphis",
+		"state": "TN"
+	},
+	{
+		"city": "Knoxville",
+		"state": "TN"
+	},
+	{
+		"city": "Chattanooga",
+		"state": "TN"
+	},
+	{
+		"city": "Birmingham",
+		"state": "AL"
+	},
+	{
+		"city": "Mobile",
+		"state": "AL"
+	},
+	{
+		"city": "Montgomery",
+		"state": "AL"
+	},
+	{
+		"city": "Jackson",
+		"state": "MS"
+	},
+	{
+		"city": "Biloxi",
+		"state": "MS"
+	},
+	{
+		"city": "New Orleans",
+		"state": "LA"
+	},
+	{
+		"city": "Baton Rouge",
+		"state": "LA"
+	},
+	{
+		"city": "Shreveport",
+		"state": "LA"
+	},
+	{
+		"city": "Little Rock",
+		"state": "AR"
+	},
+	{
+		"city": "Fayetteville",
+		"state": "AR"
+	},
+	{
+		"city": "Richmond",
+		"state": "VA"
+	},
+	{
+		"city": "Virginia Beach",
+		"state": "VA"
+	},
+	{
+		"city": "Norfolk",
+		"state": "VA"
+	},
+	{
+		"city": "Louisville",
+		"state": "KY"
+	},
+	{
+		"city": "Lexington",
+		"state": "KY"
+	},
+	{
+		"city": "Charleston",
+		"state": "WV"
+	},
+	{
+		"city": "Huntington",
+		"state": "WV"
+	}
+]
